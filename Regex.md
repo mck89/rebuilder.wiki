@@ -18,6 +18,7 @@ When the regex is complete you can get it as a string using the `render` method 
 * `split`: splits the given string using the regex
 * `replace`: replaces the matches of the regex with the supplied replacement or function on the given string
 * `greps`: filters the given array using the regex
+
 For example:
 ```php
 $regex = REBuilder\Rebuilder::create("mi", "#");
