@@ -21,7 +21,7 @@ When the regex is complete you can get it as a string using the `render` method 
 
 For example:
 ```php
-$regex = REBuilder\Rebuilder::create("mi", "#");
+$regex = REBuilder\Rebuilder::create();
 $regex->addChar("a");
 echo $regex->replace("b", "abc"); //bbc
 ```
