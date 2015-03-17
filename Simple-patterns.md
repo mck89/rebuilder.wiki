@@ -33,3 +33,16 @@ $regex->addChild(new REBuilder\Pattern\GenericCharType("w"));
 echo $regex; // "/\w/"
 ```
 You can set or get the generic char type identifier using `setIdentifier` and `getIdentifier` methods.
+
+## Dot
+The class `REBuilder\Pattern\Dot` represents a dot as described in [PHP documentation](http://php.net/manual/en/regexp.reference.dot.php), that matches any character. It can be added using `addDot` or `addDotAndContinue`:
+```php
+$regex->addDot();
+
+//or
+
+$regex->addChild(new REBuilder\Pattern\Dot());
+
+echo $regex; // "/./"
+```
+In UTF-8 mode if you want to match a single byte you can use the `REBuilder\Pattern\Byte` class with `addByte` or `addByteAndContinue`.
