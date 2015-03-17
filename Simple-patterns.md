@@ -20,6 +20,7 @@ The class `REBuilder\Pattern\GenericCharType` represents a generic character typ
 * \w: word characters
 * \d: decimal digits
 * \s: whitespaces
+
 You can find the complete list of generic character types in [PHP documentation](http://php.net/manual/en/regexp.reference.escape.php).
 
 It can be added using `addGenericCharType` or `addGenericCharTypeAndContinue`, this functions accept the identifier of the generic char type:
@@ -97,6 +98,7 @@ The class `REBuilder\Pattern\NonPrintingChar` can be used for characters that ca
 * \n: newline
 * \e: escape
 * \r: carriage return
+
 You can find the complete list of non printing characters in [PHP documentation](http://php.net/manual/en/regexp.reference.escape.php).
 
 It can be added using `addNonPrintingChar` or `addNonPrintingCharAndContinue`, this functions accept the identifier of the non printing character:
