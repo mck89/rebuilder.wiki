@@ -34,6 +34,8 @@ echo $regex; // "/\w/"
 ```
 You can set or get the generic char type identifier using `setIdentifier` and `getIdentifier` methods.
 
+Note that this class throws exceptions if you set invalid identifiers.
+
 ## Dot
 The class `REBuilder\Pattern\Dot` represents a dot as described in [PHP documentation](http://php.net/manual/en/regexp.reference.dot.php), that matches any character. It can be added using `addDot` or `addDotAndContinue`:
 ```php
