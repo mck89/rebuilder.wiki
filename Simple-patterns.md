@@ -67,7 +67,7 @@ Note that this class throws exceptions if you set an invalid hexadecimal number 
 ## OctalChar
 The class `REBuilder\Pattern\OctalChar` represents a character whose code number is defined by three octal digits. It can be added using `addOctalChar` or `addOctalCharAndContinue`, this functions accept the octal number that identifies the character:
 ```php
-$regex->OctalChar("022");
+$regex->addOctalChar("022");
 
 //or
 
@@ -78,3 +78,16 @@ echo $regex; // "/\011/"
 You can set or get the octal code using `setChar` and `getChar` methods.
 
 Note that this class throws exceptions if you set an invalid octal number or if it's longer than 3 characters.
+
+## ControlChar
+The class `REBuilder\Pattern\ControlChar` represents a control character (to better understand its behaviour refer to the [PHP cocumentation](http://php.net/manual/en/regexp.reference.escape.php)). It can be added using `addControlChar` or `addControlCharAndContinue`, this functions accept a character:
+```php
+$regex->addControlChar(";");
+
+//or
+
+$regex->addChild(new REBuilder\Pattern\ControlChar(";"));
+
+echo $regex; // "/\c;/"
+```
+You can set or get the character using `setChar` and `getChar` methods.
