@@ -48,7 +48,7 @@ $regex->addChild(new REBuilder\Pattern\Dot());
 
 echo $regex; // "/./"
 ```
-In UTF-8 mode if you want to match a single byte you can use the `REBuilder\Pattern\Byte` class with `addByte` or `addByteAndContinue`.
+In UTF-8 mode ("u" modifier) if you want to match a single byte you can use the `REBuilder\Pattern\Byte` class with `addByte` or `addByteAndContinue`.
 
 ## HexChar
 The class `REBuilder\Pattern\HexChar` represents a character whose code number is defined by two hexadecimal digits. It can be added using `addHexChar` or `addHexCharAndContinue`, this functions accept the hexadecimal number that identifies the character:
