@@ -1,5 +1,5 @@
 # REBuilder
-This is a brief guide on how to use Rebuilder:
+This is a brief guide on how to use REBuilder:
 * [[Introduction|Introduction]]
 * [[Regex|Regex]]
 * [[Simple patterns|Simple patterns]]
