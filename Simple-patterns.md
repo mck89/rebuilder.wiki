@@ -34,7 +34,7 @@ echo $regex; // "/\w/"
 ```
 You can set or get the generic char type identifier using `setIdentifier` and `getIdentifier` methods.
 
-Note that this class throws exceptions if you set invalid identifiers.
+Note that this class throws exceptions if you set an invalid identifier.
 
 ## Dot
 The class `REBuilder\Pattern\Dot` represents a dot as described in [PHP documentation](http://php.net/manual/en/regexp.reference.dot.php), that matches any character. It can be added using `addDot` or `addDotAndContinue`:
@@ -91,3 +91,24 @@ $regex->addChild(new REBuilder\Pattern\ControlChar(";"));
 echo $regex; // "/\c;/"
 ```
 You can set or get the character using `setChar` and `getChar` methods.
+
+## NonPrintingChar
+The class `REBuilder\Pattern\NonPrintingChar` can be used for characters that can't be represented in a visible manner, like:
+* \n: newline
+* \e: escape
+* \r: carriage return
+You can find the complete list of non printing characters in [PHP documentation](http://php.net/manual/en/regexp.reference.escape.php).
+
+It can be added using `addNonPrintingChar` or `addNonPrintingCharAndContinue`, this functions accept the identifier of the non printing character:
+```php
+$regex->addNonPrintingChar("n");
+
+//or
+
+$regex->addChild(new REBuilder\Pattern\NonPrintingChar("n"));
+
+echo $regex; // "/\n/"
+```
+You can set or get the non printing character identifier using `setIdentifier` and `getIdentifier` methods.
+
+Note that this class throws exceptions if you set an invalid identifier.
