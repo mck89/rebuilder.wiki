@@ -48,3 +48,33 @@ $regex->addChild(new REBuilder\Pattern\Dot());
 echo $regex; // "/./"
 ```
 In UTF-8 mode if you want to match a single byte you can use the `REBuilder\Pattern\Byte` class with `addByte` or `addByteAndContinue`.
+
+## HexChar
+The class `REBuilder\Pattern\HexChar` represents a character whose code number is defined by two hexadecimal digits. It can be added using `addHexChar` or `addHexCharAndContinue`, this functions accept the hexadecimal number that identifies the character:
+```php
+$regex->addHexChar("A0");
+
+//or
+
+$regex->addChild(new REBuilder\Pattern\HexChar("A0"));
+
+echo $regex; // "/\xA0/"
+```
+You can set or get the hexadecimal code using `setChar` and `getChar` methods.
+
+Note that this class throws exceptions if you set an invalid hexadecimal number or if it's longer than 2 characters.
+
+## OctalChar
+The class `REBuilder\Pattern\OctalChar` represents a character whose code number is defined by three octal digits. It can be added using `addOctalChar` or `addOctalCharAndContinue`, this functions accept the octal number that identifies the character:
+```php
+$regex->OctalChar("022");
+
+//or
+
+$regex->addChild(new REBuilder\Pattern\OctalChar("011"));
+
+echo $regex; // "/\011/"
+```
+You can set or get the octal code using `setChar` and `getChar` methods.
+
+Note that this class throws exceptions if you set an invalid octal number or if it's longer than 3 characters.
