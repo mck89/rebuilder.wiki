@@ -1,5 +1,5 @@
 # Regex class
-The `REBuilder\Pattern\Regex` class represents the entire regex, everything inside the regex is a child of this class. You can create an empty Regex object using the `create` method on the base `REBuilder` class:
+The class `REBuilder\Pattern\Regex` represents the entire regex, everything inside the regex is a child of this class. You can create an empty Regex object using the `create` method on the base `REBuilder` class:
 ```php
 $regex = REBuilder\Rebuilder::create("mi", "#");
 ```
