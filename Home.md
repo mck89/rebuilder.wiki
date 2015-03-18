@@ -7,5 +7,6 @@ This is a brief guide on how to use REBuilder:
 * [[Alternations|Alternations]]
 * [[Character classes|Character classes]]
 * [[Subpatterns|Subpatterns]]
+* [[Assertions|Assertions]]
 * [[Repetitions|Repetitions]]
 * [[Anchors|Anchors]]
