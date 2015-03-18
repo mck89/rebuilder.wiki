@@ -8,3 +8,4 @@ This is a brief guide on how to use REBuilder:
 * [[Character classes|Character classes]]
 * [[Subpatterns|Subpatterns]]
 * [[Repetitions|Repetitions]]
+* [[Anchors|Anchors]]
