@@ -27,3 +27,22 @@ echo $regex; // "/(?<=b)a/"
 ```
 
 The second boolean argument indicates (if true) if the test must be negative, so it will match only if the pattern does not preceed (lookahead) or does not follow (lookbehind) the patterns in the assertion.
+
+## Simple assertions
+There are also some simple assertions you can use in your regex. In REBuilder they are instances of `REBuilder\Pattern\SimpleAssertion` and can be added using `addSimpleAssertion` or `addSimpleAssertionAndContinue`.
+
+Some examples of these assertions are (for a complete list refer to [PHP documentation](http://php.net/manual/en/regexp.reference.escape.php)):
+* \b: word boundary
+* \B: not a word boundary
+* \A: start of subject
+
+For example to match "a" only if it is a word boundary:
+```php
+$regex
+      ->addSimpleAssertionAndContinue("b")
+      ->addChar("a");
+
+echo $regex; // "/\ba/"
+```
+
+Note that only valid simple assertions identifiers can be provided, an invalid identifiers throws an exception.
