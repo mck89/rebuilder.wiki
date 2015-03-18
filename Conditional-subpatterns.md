@@ -25,3 +25,4 @@ $regex
 
 echo $regex; // "/a(?(?=c)c|d)/"
 ```
+If you don't want to use the "chain" syntax to create the regex you can also use some shortcut methods to add every part: `setIf`, `setThen`, `setElse`. These methods accept an instance of the classes listed above. You can also use getters method `getIf`, `getThen` and `getElse` to access every part of the conditional subpattern.
