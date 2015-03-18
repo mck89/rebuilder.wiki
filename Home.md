@@ -6,4 +6,5 @@ This is a brief guide on how to use REBuilder:
 * [[Unicode pattern|Unicode pattern]]
 * [[Alternations|Alternations]]
 * [[Character classes|Character classes]]
+* [[Subpatterns|Subpatterns]]
 * [[Repetitions|Repetitions]]
