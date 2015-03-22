@@ -11,3 +11,5 @@ This is a brief guide on how to use REBuilder:
 * [[Conditional subpatterns|Conditional subpatterns]]
 * [[Repetitions|Repetitions]]
 * [[Anchors|Anchors]]
+
+For the complete list of classes and methods, consult the [class reference](http://mck89.github.io/REBuilder/doc/).
